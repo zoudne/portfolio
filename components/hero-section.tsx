@@ -30,12 +30,11 @@ export function HeroSection({ language }: HeroSectionProps) {
           transition={{ duration: 0.8 }}
           className="flex flex-col md:flex-row items-center justify-center gap-12 md:gap-16"
         >
-          {/* Profile Image with Bottom Fade */}
+          {/* Profile Image - Circular Frame */}
           <div className="relative flex-shrink-0">
-            <div className="relative w-64 h-80 md:w-80 md:h-96 lg:w-96 lg:h-[28rem] overflow-hidden rounded-2xl shadow-2xl ring-2 ring-primary/20">
-              <Image src="/images/profile.png" alt={content[language].name} fill className="object-cover" priority />
-              {/* Bottom Fade Mask */}
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+            <div className="relative w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80 overflow-hidden rounded-full shadow-2xl ring-2 ring-primary/20">
+              <Image src="/images/profile.png" alt={content[language].name} fill className="object-cover object-[50%_20%]" priority />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/20 via-transparent to-transparent" />
             </div>
           </div>
 

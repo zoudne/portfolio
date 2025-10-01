@@ -80,13 +80,13 @@ export function AboutSection({ language }: AboutSectionProps) {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
               >
-                <Card className="p-6 text-center hover:shadow-lg transition-shadow bg-card/80 backdrop-blur-sm border-secondary/20">
+                {/* <Card className="p-6 text-center hover:shadow-lg transition-shadow bg-card/80 backdrop-blur-sm border-secondary/20">
                   <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
                     <highlight.icon className="w-8 h-8 text-primary" />
                   </div>
                   <h3 className="text-xl font-semibold mb-2">{highlight.title}</h3>
                   <p className="text-muted-foreground text-pretty">{highlight.description}</p>
-                </Card>
+                </Card> */}
               </motion.div>
             ))}
           </div>
