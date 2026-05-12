@@ -11,13 +11,14 @@ export function HeroSection({ language }: HeroSectionProps) {
   const content = {
     ar: {
       name: "مختار الفالوجي",
-      title: "خبير في الذكاء الاصطناعي وهندسة البرمجيات",
-      subtitle: "المدير التنفيذي لشركة زودني للحلول الذكية",
+      title:
+        "مهندس برمجيات - ماجستير في الذكاء الاصطناعي وبرمجة التطبيقات وأنظمة الويب",
+      subtitle: "خبرة سبع سنوات في التسويق، المدير التنفيذي — شركة زودني للحلول الذكية",
     },
     en: {
       name: "Mokhtar Alfalouji",
       title: "AI Expert & Software Engineering Specialist",
-      subtitle: "CEO of Zawedni Smart Solutions",
+      subtitle: "Seven years in marketing — CEO, Zawedni Smart Solutions",
     },
   }
 
@@ -74,7 +75,6 @@ export function HeroSection({ language }: HeroSectionProps) {
               transition={{ duration: 0.8, delay: 0.6 }}
               className="text-lg md:text-xl text-foreground/70"
             >
-              {content[language].subtitle}
             </motion.p>
           </div>
         </motion.div>

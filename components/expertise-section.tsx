@@ -18,10 +18,33 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
       qualifications: {
         title: "المؤهلات الأكاديمية",
         items: [
-          { year: "2024", degree: "ماجستير هندسة الكمبيوتر / تخصص الذكاء الاصطناعي", location: "تركيا" },
-          { year: "2022", degree: "ماجستير في العلوم المالية والمصرفية", location: "تركيا" },
-          { year: "2016", degree: "بكالوريوس هندسة البرمجيات", location: "الأردن", image: "/images/achievements/zarqaa-graduation.JPG" },
-          { year: "2008", degree: "دبلوم مساعد مجاز في الهندسة المعلوماتية", location: "سوريا" },
+          {
+            year: "2024",
+            degree: "ماجستير هندسة الكمبيوتر / تخصص الذكاء الاصطناعي",
+            location: "تركيا",
+            image: "/images/diploma-computer-engineering.jpg",
+          },
+          {
+            year: "2022",
+            degree: "ماجستير في العلوم المالية والمصرفية",
+            location: "تركيا",
+            image: "/images/Master in Financial and Banking Sciences.jpeg",
+          },
+          {
+            year: "2016",
+            degree: "بكالوريوس هندسة البرمجيات",
+            location: "الأردن",
+            images: [
+              "/images/achievements/zarqaa-graduation.JPG",
+              "/images/Bachelor in Software Engineering.jpeg",
+            ],
+          },
+          {
+            year: "2008",
+            degree: "دبلوم مساعد مجاز في الهندسة المعلوماتية",
+            location: "سوريا",
+            image: "/images/Associate Diploma in Computer Engineering.jpeg",
+          },
         ],
       },
       languages: {
@@ -31,21 +54,37 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
       experience: {
         title: "الخبرات العملية",
         items: [
-          { period: "2019 – 2025", role: "المدير التنفيذي", company: "شركة زودني للحلول الذكية", image: "/images/experience/ceo.jpg" },
+          {
+            period: "2019 – 2026",
+            role: "خبرة سبع سنوات في التسويق، المدير التنفيذي",
+            company: "شركة زودني للحلول الذكية",
+            image: "/images/experience/ceo.jpg",
+          },
           { period: "2019", role: "محاضر برمجة تطبيقات", company: "جامعة إربد الأهلية – الأردن", image: "/images/experience/Application Programming Lecturer.jpg" },
           { period: "2018", role: "محاضر مادة برمجة أندرويد متقدمة", company: "جامعة الزرقاء – الأردن", image: "/images/experience/Advanced Android Programming Lecturer.png" },
-          { period: "2015 – 2019", role: "مبرمج تطبيقات جوال", company: "شركة نور الأقمار – الأردن", image: "/images/experience/mobile-dev.jpg" },
+          {
+            period: "2015 – 2019",
+            role: "مبرمج تطبيقات جوال",
+            company: "شركة نور الأقمار – الأردن",
+            image: "/images/Mobile Application Developer.jpeg",
+          },
           { period: "2013 – 2015", role: "مسؤول علاقات عامة", company: "جمعية هيئة شام الخيرية – الأردن", image: "/images/experience/pr.jpg" },
-          { period: "2009 – 2011", role: "محاضر أكاديمي", company: "معهد تقنيات الحاسوب – سوريا", image: "/images/experience/academic-lecturer.jpg" },
+          {
+            period: "2009 – 2011",
+            role: "محاضر أكاديمي",
+            company: "معهد تقنيات الحاسوب – سوريا",
+            image: "/images/Academic Lecturer.jpeg",
+          },
         ],
       },
       training: {
         title: "الدورات التدريبية",
         items: [
-          "إدارة الموارد البشرية",
-          "الامتثال والحوكمة",
-          "إدارة المشاريع البرمجية",
-          "التسويق وبناء العلامة التجارية",
+          { title: "إدارة الموارد البشرية", image: "/images/Human Resources Management.jpeg" },
+          { title: "الامتثال والحوكمة" },
+          { title: "إدارة المشاريع البرمجية" },
+          { title: "التسويق وبناء العلامة التجارية" },
+          { title: "دورة التصوير الفوتوغرافي", image: "/images/Photography.jpeg" },
         ],
       },
       volunteer: {
@@ -68,10 +107,33 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
       qualifications: {
         title: "Academic Qualifications",
         items: [
-          { year: "2024", degree: "Master in Computer Engineering / AI Specialization", location: "Turkey" },
-          { year: "2022", degree: "Master in Financial and Banking Sciences", location: "Turkey" },
-          { year: "2016", degree: "Bachelor in Software Engineering", location: "Jordan", image: "/images/achievements/zarqaa-graduation.JPG" },
-          { year: "2008", degree: "Associate Diploma in Computer Engineering", location: "Syria" },
+          {
+            year: "2024",
+            degree: "Master in Computer Engineering / AI Specialization",
+            location: "Turkey",
+            image: "/images/diploma-computer-engineering.jpg",
+          },
+          {
+            year: "2022",
+            degree: "Master in Financial and Banking Sciences",
+            location: "Turkey",
+            image: "/images/Master in Financial and Banking Sciences.jpeg",
+          },
+          {
+            year: "2016",
+            degree: "Bachelor in Software Engineering",
+            location: "Jordan",
+            images: [
+              "/images/achievements/zarqaa-graduation.JPG",
+              "/images/Bachelor in Software Engineering.jpeg",
+            ],
+          },
+          {
+            year: "2008",
+            degree: "Associate Diploma in Computer Engineering",
+            location: "Syria",
+            image: "/images/Associate Diploma in Computer Engineering.jpeg",
+          },
         ],
       },
       languages: {
@@ -81,21 +143,37 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
       experience: {
         title: "Professional Experience",
         items: [
-          { period: "2019 – 2025", role: "Chief Executive Officer", company: "Zawedni Smart Solutions", image: "/images/experience/ceo.jpg" },
+          {
+            period: "2019 – 2026",
+            role: "Seven years of experience in marketing — Chief Executive Officer",
+            company: "Zawedni Smart Solutions",
+            image: "/images/experience/ceo.jpg",
+          },
           { period: "2019", role: "Application Programming Lecturer", company: "Irbid National University – Jordan", image: "/images/experience/Application Programming Lecturer.jpg" },
           { period: "2018", role: "Advanced Android Programming Lecturer", company: "Zarqa University – Jordan", image: "/images/experience/Advanced Android Programming Lecturer.png" },
-          { period: "2015 – 2019", role: "Mobile Application Developer", company: "Noor Al-Aqmar Company – Jordan", image: "/images/experience/mobile-dev.jpg" },
+          {
+            period: "2015 – 2019",
+            role: "Mobile Application Developer",
+            company: "Noor Al-Aqmar Company – Jordan",
+            image: "/images/Mobile Application Developer.jpeg",
+          },
           { period: "2013 – 2015", role: "Public Relations Officer", company: "Sham Charitable Society – Jordan", image: "/images/experience/pr.jpg" },
-          { period: "2009 – 2011", role: "Academic Lecturer", company: "Computer Technology Institute – Syria", image: "/images/experience/academic-lecturer.jpg" },
+          {
+            period: "2009 – 2011",
+            role: "Academic Lecturer",
+            company: "Computer Technology Institute – Syria",
+            image: "/images/Academic Lecturer.jpeg",
+          },
         ],
       },
       training: {
         title: "Training Courses",
         items: [
-          "Human Resources Management",
-          "Compliance and Governance",
-          "Software Project Management",
-          "Marketing and Brand Building",
+          { title: "Human Resources Management", image: "/images/Human Resources Management.jpeg" },
+          { title: "Compliance and Governance" },
+          { title: "Software Project Management" },
+          { title: "Marketing and Brand Building" },
+          { title: "Photography Course", image: "/images/Photography.jpeg" },
         ],
       },
       volunteer: {
@@ -161,82 +239,46 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
                           <p className="font-semibold">{item.degree}</p>
                           <p className="text-sm text-muted-foreground">{item.location}</p>
                         </div>
-                        {item.image && (
-                          <Dialog>
-                            <DialogTrigger asChild>
-                              <motion.div
-                                initial={{ opacity: 0, scale: 0.98 }}
-                                whileInView={{ opacity: 1, scale: 1 }}
-                                transition={{ duration: 0.4 }}
-                                viewport={{ once: true }}
-                                className="relative rounded-lg overflow-hidden shadow-md cursor-pointer group w-full max-w-xl"
-                              >
-                                <Image
-                                  src={item.image}
-                                  alt={item.degree}
-                                  width={1200}
-                                  height={800}
-                                  className="w-full h-auto transition-transform duration-300 group-hover:scale-105"
-                                />
-                                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
-                                  <ZoomIn className="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                        {(() => {
+                          const imgs =
+                            "images" in item && item.images?.length
+                              ? item.images
+                              : "image" in item && item.image
+                                ? [item.image]
+                                : []
+                          return imgs.map((src, imgIndex) => (
+                            <Dialog key={`${index}-${imgIndex}`}>
+                              <DialogTrigger asChild>
+                                <motion.div
+                                  initial={{ opacity: 0, scale: 0.98 }}
+                                  whileInView={{ opacity: 1, scale: 1 }}
+                                  transition={{ duration: 0.4 }}
+                                  viewport={{ once: true }}
+                                  className="relative rounded-lg overflow-hidden shadow-md cursor-pointer group w-full max-w-xl"
+                                >
+                                  <Image
+                                    src={src}
+                                    alt={item.degree}
+                                    width={1200}
+                                    height={800}
+                                    className="w-full h-auto transition-transform duration-300 group-hover:scale-105"
+                                  />
+                                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
+                                    <ZoomIn className="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                                  </div>
+                                </motion.div>
+                              </DialogTrigger>
+                              <DialogContent className="max-w-7xl w-[95vw] p-0 bg-transparent border-0">
+                                <div className="relative w-full">
+                                  <Image src={src} alt={item.degree} width={1920} height={1280} className="w-full h-auto rounded-lg" />
                                 </div>
-                              </motion.div>
-                            </DialogTrigger>
-                            <DialogContent className="max-w-7xl w-[95vw] p-0 bg-transparent border-0">
-                              <div className="relative w-full">
-                                <Image src={item.image} alt={item.degree} width={1920} height={1280} className="w-full h-auto rounded-lg" />
-                              </div>
-                            </DialogContent>
-                          </Dialog>
-                        )}
+                              </DialogContent>
+                            </Dialog>
+                          ))
+                        })()}
                       </div>
                     </div>
                   ))}
-                </div>
-
-                <div className="mt-8 pt-8 border-t border-primary/20">
-                  <Dialog>
-                    <DialogTrigger asChild>
-                      <motion.div
-                        initial={{ opacity: 0, scale: 0.95 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        transition={{ duration: 0.6, delay: 0.2 }}
-                        viewport={{ once: true }}
-                        className="relative rounded-lg overflow-hidden shadow-2xl cursor-pointer group"
-                      >
-                        <Image
-                          src="/images/diploma-computer-engineering.jpg"
-                          alt={
-                            language === "ar"
-                              ? "شهادة ماجستير هندسة الكمبيوتر"
-                              : "Master's Degree in Computer Engineering"
-                          }
-                          width={1200}
-                          height={850}
-                          className="w-full h-auto transition-transform duration-300 group-hover:scale-105"
-                        />
-                        <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
-                          <ZoomIn className="w-12 h-12 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                        </div>
-                      </motion.div>
-                    </DialogTrigger>
-                    <DialogContent className="max-w-7xl w-[95vw] p-0 bg-transparent border-0">
-                      <div className="relative w-full">
-                        <Image
-                          src="/images/diploma-computer-engineering.jpg"
-                          alt={
-                            language === "ar"
-                              ? "شهادة ماجستير هندسة الكمبيوتر"
-                              : "Master's Degree in Computer Engineering"
-                          }
-                          width={1920}
-                          height={1360}
-                          className="w-full h-auto rounded-lg"
-                        />
-                      </div>
-                    </DialogContent>
-                  </Dialog>
                 </div>
               </Card>
             </motion.div>
@@ -334,35 +376,78 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
               </Card>
             </motion.div>
 
-            {/* Training & Volunteer in Grid */}
-            <div className="grid md:grid-cols-2 gap-6">
+            {/* Training & Volunteer: training spans wider for certificate grid */}
+            <div className="grid md:grid-cols-3 gap-6 items-start">
               {/* Training */}
               <motion.div
+                className="md:col-span-2"
                 initial={{ opacity: 0, x: language === "ar" ? 50 : -50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6 }}
                 viewport={{ once: true }}
               >
-                <Card className="p-8 h-full bg-gradient-to-br from-secondary/5 to-primary/5 border-secondary/20">
+                <Card className="p-6 sm:p-8 h-full bg-gradient-to-br from-secondary/5 to-primary/5 border-secondary/20">
                   <div className="flex items-center gap-3 mb-6">
                     <div className="p-3 rounded-lg bg-secondary/10">
                       <BookOpen className="w-6 h-6 text-secondary" />
                     </div>
                     <h3 className="text-xl font-bold">{content[language].training.title}</h3>
                   </div>
-                  <ul className="space-y-3">
+                  <div className="grid gap-4 sm:grid-cols-2">
                     {content[language].training.items.map((item, index) => (
-                      <li key={index} className="flex items-start gap-2">
-                        <div className="w-2 h-2 rounded-full bg-secondary mt-2 shrink-0" />
-                        <span>{item}</span>
-                      </li>
+                      <motion.div
+                        key={index}
+                        initial={{ opacity: 0, y: 10 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.35, delay: index * 0.05 }}
+                        viewport={{ once: true }}
+                        className="rounded-xl border border-secondary/20 bg-card/60 backdrop-blur-sm p-4 flex flex-col gap-3 shadow-sm hover:border-secondary/35 hover:shadow-md transition-all"
+                      >
+                        <div className="flex items-start gap-2.5">
+                          <div className="w-2 h-2 rounded-full bg-secondary mt-2 shrink-0" aria-hidden />
+                          <p className="font-semibold text-sm sm:text-base leading-snug text-pretty">{item.title}</p>
+                        </div>
+                        {item.image ? (
+                          <Dialog>
+                            <DialogTrigger asChild>
+                              <button
+                                type="button"
+                                className="relative w-full rounded-lg overflow-hidden border border-secondary/15 shadow-sm cursor-pointer group text-start ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+                              >
+                                <Image
+                                  src={item.image}
+                                  alt={item.title}
+                                  width={900}
+                                  height={620}
+                                  className="w-full h-auto max-h-52 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
+                                />
+                                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors flex items-center justify-center">
+                                  <ZoomIn className="w-9 h-9 text-white opacity-0 group-hover:opacity-100 transition-opacity drop-shadow-md" />
+                                </div>
+                              </button>
+                            </DialogTrigger>
+                            <DialogContent className="max-w-7xl w-[95vw] p-0 bg-transparent border-0">
+                              <div className="relative w-full">
+                                <Image
+                                  src={item.image}
+                                  alt={item.title}
+                                  width={1920}
+                                  height={1280}
+                                  className="w-full h-auto rounded-lg"
+                                />
+                              </div>
+                            </DialogContent>
+                          </Dialog>
+                        ) : null}
+                      </motion.div>
                     ))}
-                  </ul>
+                  </div>
                 </Card>
               </motion.div>
 
               {/* Volunteer */}
               <motion.div
+                className="md:col-span-1"
                 initial={{ opacity: 0, x: language === "ar" ? -50 : 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6 }}
