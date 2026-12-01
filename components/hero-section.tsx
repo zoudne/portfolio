@@ -34,7 +34,7 @@ export function HeroSection({ language }: HeroSectionProps) {
           {/* Profile Image - Circular Frame */}
           <div className="relative flex-shrink-0">
             <div className="relative w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80 overflow-hidden rounded-full shadow-2xl ring-2 ring-primary/20">
-              <Image src="/images/profile.png" alt={content[language].name} fill className="object-cover object-[50%_20%] scale-100 origin-center" priority />
+              <Image src="/images/profile.jpeg" alt={content[language].name} fill className="object-cover object-[50%_15%] scale-100 origin-center" priority />
               <div className="absolute inset-0 bg-gradient-to-t from-background/20 via-transparent to-transparent" />
             </div>
           </div>

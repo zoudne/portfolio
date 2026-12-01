@@ -49,7 +49,14 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
       },
       languages: {
         title: "اللغات",
-        items: ["العربية (لغة أم)", "الإنجليزية", "التركية"],
+        items: [
+          { name: "العربية (لغة أم)" },
+          { name: "الإنجليزية" },
+          {
+            name: "التركية (مستوى C1)",
+            image: "/images/tomer.jpeg",
+          },
+        ],
       },
       experience: {
         title: "الخبرات العملية",
@@ -60,13 +67,24 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
             company: "شركة زودني للحلول الذكية",
             image: "/images/experience/ceo.jpg",
           },
-          { period: "2019", role: "محاضر برمجة تطبيقات", company: "جامعة إربد الأهلية – الأردن", image: "/images/experience/Application Programming Lecturer.jpg" },
+          {
+            period: "2019",
+            role: "محاضر برمجة تطبيقات",
+            company: "جامعة إربد الأهلية – الأردن",
+            image: "/images/جامعة اربد الاهلية - محاضر برمجة تطبيقات.jpeg",
+          },
           { period: "2018", role: "محاضر مادة برمجة أندرويد متقدمة", company: "جامعة الزرقاء – الأردن", image: "/images/experience/Advanced Android Programming Lecturer.png" },
           {
             period: "2015 – 2019",
             role: "مبرمج تطبيقات جوال",
             company: "شركة نور الأقمار – الأردن",
             image: "/images/Mobile Application Developer.jpeg",
+          },
+          {
+            period: "2014 – 2021",
+            role: "مسؤول الامتثال وإدارة المخاطر",
+            company: "جمعية الجسد الواحد الخيرية – الأردن",
+            image: "/images/aljasad alwahed charity.jpeg",
           },
           { period: "2013 – 2015", role: "مسؤول علاقات عامة", company: "جمعية هيئة شام الخيرية – الأردن", image: "/images/experience/pr.jpg" },
           {
@@ -81,7 +99,10 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
         title: "الدورات التدريبية",
         items: [
           { title: "إدارة الموارد البشرية", image: "/images/Human Resources Management.jpeg" },
-          { title: "الامتثال والحوكمة" },
+          {
+            title: "الامتثال والتدقيق وإدارة المخاطر",
+            image: "/images/risk management.jpeg",
+          },
           { title: "إدارة المشاريع البرمجية" },
           { title: "التسويق وبناء العلامة التجارية" },
           { title: "دورة التصوير الفوتوغرافي", image: "/images/Photography.jpeg" },
@@ -90,10 +111,10 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
       volunteer: {
         title: "الأعمال التطوعية",
         items: [
-          "جمعية الجسد الواحد الخيرية – الأردن",
-          "جمعية نماء الخيرية – الكويت",
-          "جمعية نفع الخيرية – الكويت",
-          "جمعية إنسان – تركيا",
+          { title: "جمعية الجسد الواحد الخيرية – الأردن" },
+          { title: "جمعية نماء الخيرية – الكويت" },
+          { title: "جمعية نفع الخيرية – الكويت" },
+          { title: "جمعية إنسان – تركيا" },
         ],
       },
       interests: {
@@ -138,7 +159,14 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
       },
       languages: {
         title: "Languages",
-        items: ["Arabic (Native)", "English", "Turkish"],
+        items: [
+          { name: "Arabic (Native)" },
+          { name: "English" },
+          {
+            name: "Turkish (C1)",
+            image: "/images/tomer.jpeg",
+          },
+        ],
       },
       experience: {
         title: "Professional Experience",
@@ -149,13 +177,24 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
             company: "Zawedni Smart Solutions",
             image: "/images/experience/ceo.jpg",
           },
-          { period: "2019", role: "Application Programming Lecturer", company: "Irbid National University – Jordan", image: "/images/experience/Application Programming Lecturer.jpg" },
+          {
+            period: "2019",
+            role: "Application Programming Lecturer",
+            company: "Irbid National University – Jordan",
+            image: "/images/جامعة اربد الاهلية - محاضر برمجة تطبيقات.jpeg",
+          },
           { period: "2018", role: "Advanced Android Programming Lecturer", company: "Zarqa University – Jordan", image: "/images/experience/Advanced Android Programming Lecturer.png" },
           {
             period: "2015 – 2019",
             role: "Mobile Application Developer",
             company: "Noor Al-Aqmar Company – Jordan",
             image: "/images/Mobile Application Developer.jpeg",
+          },
+          {
+            period: "2014 – 2021",
+            role: "Compliance and Risk Management Officer",
+            company: "Al-Jasad Al-Wahed Charity Association – Jordan",
+            image: "/images/aljasad alwahed charity.jpeg",
           },
           { period: "2013 – 2015", role: "Public Relations Officer", company: "Sham Charitable Society – Jordan", image: "/images/experience/pr.jpg" },
           {
@@ -170,7 +209,10 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
         title: "Training Courses",
         items: [
           { title: "Human Resources Management", image: "/images/Human Resources Management.jpeg" },
-          { title: "Compliance and Governance" },
+          {
+            title: "Compliance, Audit & Risk Management",
+            image: "/images/risk management.jpeg",
+          },
           { title: "Software Project Management" },
           { title: "Marketing and Brand Building" },
           { title: "Photography Course", image: "/images/Photography.jpeg" },
@@ -179,10 +221,10 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
       volunteer: {
         title: "Volunteer Work",
         items: [
-          "One Body Charitable Society – Jordan",
-          "Namaa Charitable Society – Kuwait",
-          "Nafa Charitable Society – Kuwait",
-          "Insan Society – Turkey",
+          { title: "One Body Charitable Society – Jordan" },
+          { title: "Namaa Charitable Society – Kuwait" },
+          { title: "Nafa Charitable Society – Kuwait" },
+          { title: "Insan Society – Turkey" },
         ],
       },
       interests: {
@@ -290,18 +332,57 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
             >
-              <Card className="p-8 bg-gradient-to-br from-secondary/5 to-primary/5 border-secondary/20">
+              <Card className="overflow-hidden p-6 sm:p-8 bg-gradient-to-br from-secondary/5 to-primary/5 border-secondary/20">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="p-3 rounded-lg bg-secondary/10">
                     <Globe className="w-6 h-6 text-secondary" />
                   </div>
                   <h3 className="text-2xl font-bold">{content[language].languages.title}</h3>
                 </div>
-                <div className="flex flex-wrap gap-3">
+                <div className="grid gap-4 sm:grid-cols-3">
                   {content[language].languages.items.map((lang, index) => (
-                    <Badge key={index} variant="outline" className="text-base py-2 px-4">
-                      {lang}
-                    </Badge>
+                    <div
+                      key={index}
+                      className={`rounded-xl border border-secondary/20 bg-card/50 p-4 ${
+                        lang.image ? "sm:col-span-3" : ""
+                      }`}
+                    >
+                      <Badge variant="outline" className="text-base py-2 px-4 mb-3">
+                        {lang.name}
+                      </Badge>
+                      {lang.image ? (
+                        <Dialog>
+                          <DialogTrigger asChild>
+                            <button
+                              type="button"
+                              className="relative block w-full rounded-lg overflow-hidden bg-background/40 cursor-pointer group ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+                            >
+                              <Image
+                                src={lang.image}
+                                alt={lang.name}
+                                width={1400}
+                                height={1000}
+                                className="w-full h-auto object-contain transition-transform duration-300 group-hover:scale-[1.01]"
+                              />
+                              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors flex items-center justify-center">
+                                <ZoomIn className="w-9 h-9 text-white opacity-0 group-hover:opacity-100 transition-opacity drop-shadow-md" />
+                              </div>
+                            </button>
+                          </DialogTrigger>
+                          <DialogContent className="max-w-7xl w-[95vw] p-0 bg-transparent border-0">
+                            <div className="relative w-full">
+                              <Image
+                                src={lang.image}
+                                alt={lang.name}
+                                width={1920}
+                                height={1280}
+                                className="w-full h-auto rounded-lg"
+                              />
+                            </div>
+                          </DialogContent>
+                        </Dialog>
+                      ) : null}
+                    </div>
                   ))}
                 </div>
               </Card>
@@ -376,101 +457,102 @@ export function ExpertiseSection({ language }: ExpertiseSectionProps) {
               </Card>
             </motion.div>
 
-            {/* Training & Volunteer: training spans wider for certificate grid */}
-            <div className="grid md:grid-cols-3 gap-6 items-start">
-              {/* Training */}
-              <motion.div
-                className="md:col-span-2"
-                initial={{ opacity: 0, x: language === "ar" ? 50 : -50 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.6 }}
-                viewport={{ once: true }}
-              >
-                <Card className="p-6 sm:p-8 h-full bg-gradient-to-br from-secondary/5 to-primary/5 border-secondary/20">
-                  <div className="flex items-center gap-3 mb-6">
-                    <div className="p-3 rounded-lg bg-secondary/10">
-                      <BookOpen className="w-6 h-6 text-secondary" />
-                    </div>
-                    <h3 className="text-xl font-bold">{content[language].training.title}</h3>
+            {/* Training — full-width certificate gallery */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+            >
+              <Card className="overflow-hidden p-5 sm:p-8 bg-gradient-to-br from-secondary/5 to-primary/5 border-secondary/20">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="p-3 rounded-lg bg-secondary/10">
+                    <BookOpen className="w-6 h-6 text-secondary" />
                   </div>
-                  <div className="grid gap-4 sm:grid-cols-2">
-                    {content[language].training.items.map((item, index) => (
-                      <motion.div
-                        key={index}
-                        initial={{ opacity: 0, y: 10 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.35, delay: index * 0.05 }}
-                        viewport={{ once: true }}
-                        className="rounded-xl border border-secondary/20 bg-card/60 backdrop-blur-sm p-4 flex flex-col gap-3 shadow-sm hover:border-secondary/35 hover:shadow-md transition-all"
-                      >
-                        <div className="flex items-start gap-2.5">
-                          <div className="w-2 h-2 rounded-full bg-secondary mt-2 shrink-0" aria-hidden />
-                          <p className="font-semibold text-sm sm:text-base leading-snug text-pretty">{item.title}</p>
-                        </div>
-                        {item.image ? (
-                          <Dialog>
-                            <DialogTrigger asChild>
-                              <button
-                                type="button"
-                                className="relative w-full rounded-lg overflow-hidden border border-secondary/15 shadow-sm cursor-pointer group text-start ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
-                              >
-                                <Image
-                                  src={item.image}
-                                  alt={item.title}
-                                  width={900}
-                                  height={620}
-                                  className="w-full h-auto max-h-52 object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
-                                />
-                                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/15 transition-colors flex items-center justify-center">
-                                  <ZoomIn className="w-9 h-9 text-white opacity-0 group-hover:opacity-100 transition-opacity drop-shadow-md" />
-                                </div>
-                              </button>
-                            </DialogTrigger>
-                            <DialogContent className="max-w-7xl w-[95vw] p-0 bg-transparent border-0">
-                              <div className="relative w-full">
-                                <Image
-                                  src={item.image}
-                                  alt={item.title}
-                                  width={1920}
-                                  height={1280}
-                                  className="w-full h-auto rounded-lg"
-                                />
-                              </div>
-                            </DialogContent>
-                          </Dialog>
-                        ) : null}
-                      </motion.div>
-                    ))}
-                  </div>
-                </Card>
-              </motion.div>
+                  <h3 className="text-xl sm:text-2xl font-bold">{content[language].training.title}</h3>
+                </div>
 
-              {/* Volunteer */}
-              <motion.div
-                className="md:col-span-1"
-                initial={{ opacity: 0, x: language === "ar" ? -50 : 50 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.6 }}
-                viewport={{ once: true }}
-              >
-                <Card className="p-8 h-full bg-gradient-to-br from-primary/5 to-secondary/5 border-primary/20">
-                  <div className="flex items-center gap-3 mb-6">
-                    <div className="p-3 rounded-lg bg-primary/10">
-                      <Heart className="w-6 h-6 text-primary" />
-                    </div>
-                    <h3 className="text-xl font-bold">{content[language].volunteer.title}</h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                  {content[language].training.items.map((item, index) => (
+                    <motion.div
+                      key={index}
+                      initial={{ opacity: 0, y: 10 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.35, delay: index * 0.05 }}
+                      viewport={{ once: true }}
+                      className={`rounded-xl border border-secondary/20 bg-card/50 overflow-hidden flex flex-col ${
+                        item.image ? "" : "justify-center min-h-[4.5rem] px-4 py-3"
+                      }`}
+                    >
+                      <div className="flex items-start gap-2.5 px-3 pt-3 pb-2">
+                        <div className="w-2 h-2 rounded-full bg-secondary mt-2 shrink-0" aria-hidden />
+                        <p className="font-semibold text-sm sm:text-base leading-snug text-pretty">{item.title}</p>
+                      </div>
+                      {item.image ? (
+                        <Dialog>
+                          <DialogTrigger asChild>
+                            <button
+                              type="button"
+                              className="relative mt-auto w-full aspect-[4/3] bg-background/30 cursor-pointer group ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+                            >
+                              <Image
+                                src={item.image}
+                                alt={item.title}
+                                fill
+                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                className="object-contain p-2 transition-transform duration-300 group-hover:scale-[1.02]"
+                              />
+                              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors flex items-center justify-center">
+                                <ZoomIn className="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity drop-shadow-md" />
+                              </div>
+                            </button>
+                          </DialogTrigger>
+                          <DialogContent className="max-w-7xl w-[95vw] p-0 bg-transparent border-0">
+                            <div className="relative w-full">
+                              <Image
+                                src={item.image}
+                                alt={item.title}
+                                width={1920}
+                                height={1280}
+                                className="w-full h-auto rounded-lg"
+                              />
+                            </div>
+                          </DialogContent>
+                        </Dialog>
+                      ) : null}
+                    </motion.div>
+                  ))}
+                </div>
+              </Card>
+            </motion.div>
+
+            {/* Volunteer */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+            >
+              <Card className="p-6 sm:p-8 bg-gradient-to-br from-primary/5 to-secondary/5 border-primary/20">
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="p-3 rounded-lg bg-primary/10">
+                    <Heart className="w-6 h-6 text-primary" />
                   </div>
-                  <ul className="space-y-3">
-                    {content[language].volunteer.items.map((item, index) => (
-                      <li key={index} className="flex items-start gap-2">
-                        <div className="w-2 h-2 rounded-full bg-primary mt-2 shrink-0" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </Card>
-              </motion.div>
-            </div>
+                  <h3 className="text-xl sm:text-2xl font-bold">{content[language].volunteer.title}</h3>
+                </div>
+                <ul className="grid gap-3 sm:grid-cols-2">
+                  {content[language].volunteer.items.map((item, index) => (
+                    <li
+                      key={index}
+                      className="flex items-start gap-2 rounded-lg border border-primary/15 bg-card/40 px-4 py-3"
+                    >
+                      <div className="w-2 h-2 rounded-full bg-primary mt-2 shrink-0" />
+                      <span>{item.title}</span>
+                    </li>
+                  ))}
+                </ul>
+              </Card>
+            </motion.div>
 
             {/* Interests */}
             <motion.div
